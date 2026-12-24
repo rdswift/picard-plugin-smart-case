@@ -1,6 +1,7 @@
 "manifest.description" = "This plugin adds a new scripting function `$smart_case(text)` to Capitalize The First Character In Every Word Of The Text."
-"manifest.long_description" = "This plugin adds a new scripting function `$smart_case(text)` to Capitalize The First Character In Every Word Of The Text. The conversion leaves words containing embedded uppercase as-is (i.e. USA or DoA).\n\nThis is based on the Picard v2 plugin \"Smart Title Case\" by Sophist (based on an earlier plugin by Javier Kohen).\n\n<!--\nTranslators, please add a line after this comment to credit your translation such as:\n\n*Translated by {your name}*\n-->\n"
+"manifest.long_description" = "This plugin adds a new scripting function `$smart_case(text)` to Capitalize The First Character In Every Word Of The Text. The conversion leaves words containing embedded uppercase as-is (i.e. USA or DoA).\n\nThis is based on the Picard v2 plugin \"Smart Title Case\" by Sophist (based on an earlier plugin by Javier Kohen)."
 "manifest.name" = "Smart Case"
+"manifest.translator" = "Translated by {your name}"
 
 "help.smartcase.documentation" = "Capitalize The First Character On Every Word Of The Text. Words containing embedded uppercase are left as-is (i.e. USA or DoA)."
 "help.smartcase.signature" = "$smart_case(text)"
